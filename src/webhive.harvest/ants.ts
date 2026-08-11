@@ -186,11 +186,11 @@ export const ants: Ant[] = [
     target: 'http://unscriptable.com/feed/',
     defaultCategory: 'JavaScript',
   },
-  {
-    name: 'w3',
-    target: 'http://www.w3.org/blog/news/feed',
-    defaultCategory: 'Web',
-  },
+  // {
+  //   name: 'w3',
+  //   target: 'http://www.w3.org/blog/news/feed',
+  //   defaultCategory: 'Web',
+  // },
   {
     name: 'webapplog',
     target: 'http://webapplog.com/feed/',
