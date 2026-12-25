@@ -25,11 +25,11 @@ export const ants: Ant[] = [
     target: 'https://feed.rutracker.cc/atom/f/1425.atom',
     defaultCategory: 'Books',
   },
-  {
-    name: '2ality',
-    target: 'http://feeds.feedburner.com/2ality',
-    defaultCategory: 'JavaScript',
-  },
+  // {
+  //   name: '2ality',
+  //   target: 'http://feeds.feedburner.com/2ality',
+  //   defaultCategory: 'JavaScript',
+  // },
   {
     name: 'echojs',
     target: 'http://www.echojs.com/rss',
@@ -280,11 +280,19 @@ export const ants: Ant[] = [
   // { name: '?', target: 'http://feeds.soundcloud.com/users/soundcloud:users:206137365/sounds.rss', defaultCategory: 'Web' },
   // { name: 'dead', target: 'https://api.hotjs.net/skills/all/resources?page=1', defaultCategory: 'Web' },
   // { name: 'abandoned', target: 'https://www.iandevlin.com/blog/feed', defaultCategory: 'Web' },
-  { name: 'jlongster', target: 'http://feedpress.me/jlongster', defaultCategory: 'Web' },
+  {
+    name: 'jlongster',
+    target: 'http://feedpress.me/jlongster',
+    defaultCategory: 'Web',
+  },
   // { name: 'not rss', target: 'https://www.javascripting.com/?sort=new', defaultCategory: 'Web' },
   // { name: 'connect_timeoutknowthen', target: 'https://www.knowthen.com/rss.xml', defaultCategory: 'Dev' },
   // { name: 'abandoned', target: 'http://pepelsbey.net/feed/', defaultCategory: 'Web' },
-  { name: 'smashingmagazine', target: 'http://rss1.smashingmagazine.com/feed/', defaultCategory: 'Web' },
+  {
+    name: 'smashingmagazine',
+    target: 'http://rss1.smashingmagazine.com/feed/',
+    defaultCategory: 'Web',
+  },
   // { name: 'dead', target: 'http://www.templateworld.com/free_templates.html', defaultCategory: 'Web' },
   // { name: 'dead', target: 'http://www.techdays.ru/feeds/rss', defaultCategory: 'Video' },
 ];
