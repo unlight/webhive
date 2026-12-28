@@ -280,11 +280,11 @@ export const ants: Ant[] = [
   // { name: '?', target: 'http://feeds.soundcloud.com/users/soundcloud:users:206137365/sounds.rss', defaultCategory: 'Web' },
   // { name: 'dead', target: 'https://api.hotjs.net/skills/all/resources?page=1', defaultCategory: 'Web' },
   // { name: 'abandoned', target: 'https://www.iandevlin.com/blog/feed', defaultCategory: 'Web' },
-  {
-    name: 'jlongster',
-    target: 'http://feedpress.me/jlongster',
-    defaultCategory: 'Web',
-  },
+  // {
+  //   name: 'jlongster',
+  //   target: 'http://feedpress.me/jlongster',
+  //   defaultCategory: 'Web',
+  // },
   // { name: 'not rss', target: 'https://www.javascripting.com/?sort=new', defaultCategory: 'Web' },
   // { name: 'connect_timeoutknowthen', target: 'https://www.knowthen.com/rss.xml', defaultCategory: 'Dev' },
   // { name: 'abandoned', target: 'http://pepelsbey.net/feed/', defaultCategory: 'Web' },
