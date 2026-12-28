@@ -32,42 +32,42 @@ export const ants: Ant[] = [
   // },
   {
     name: 'echojs',
-    target: 'http://www.echojs.com/rss',
+    target: 'https://www.echojs.com/rss',
     defaultCategory: 'JavaScript',
   },
   {
     name: 'chikuyonok',
-    target: 'http://feeds.feedburner.com/chikuyonok/vikk?format=xml',
+    target: 'https://feeds.feedburner.com/chikuyonok/vikk?format=xml',
     defaultCategory: 'Frontend',
   },
   {
     name: 'csstricks',
-    target: 'http://feeds.feedburner.com/CssTricks',
+    target: 'https://feeds.feedburner.com/CssTricks',
     defaultCategory: 'CSS',
   },
   {
     name: 'dotnettricks',
-    target: 'http://feeds.feedburner.com/dotnettricks?format=xml',
+    target: 'https://feeds.feedburner.com/dotnettricks?format=xml',
     defaultCategory: '.NET',
   },
   {
     name: 'nczonline',
-    target: 'http://feeds.feedburner.com/nczonline',
+    target: 'https://feeds.feedburner.com/nczonline',
     defaultCategory: 'JavaScript',
   },
   {
     name: 'webreflection',
-    target: 'http://webreflection.blogspot.com/feeds/posts/default?alt=rss',
+    target: 'https://webreflection.blogspot.com/feeds/posts/default?alt=rss',
     defaultCategory: 'Web',
   },
   {
     name: 'html5doctor',
-    target: 'http://feeds.feedburner.com/html5doctor?format=xml',
+    target: 'https://feeds.feedburner.com/html5doctor?format=xml',
     defaultCategory: 'HTML',
   },
   {
     name: 'javascriptweekly',
-    target: 'http://javascriptweekly.com/rss/244mk13g',
+    target: 'https://javascriptweekly.com/rss/244mk13g',
     defaultCategory: 'JavaScript',
   },
   {
@@ -77,17 +77,17 @@ export const ants: Ant[] = [
   },
   {
     name: 'netcurry',
-    target: 'http://feeds.feedburner.com/netCurryRecentArticles',
+    target: 'https://feeds.feedburner.com/netCurryRecentArticles',
     defaultCategory: 'Web',
   },
   {
     name: 'addyosmani',
-    target: 'http://feeds.feedburner.com/addyosmani?format=xml',
+    target: 'https://feeds.feedburner.com/addyosmani?format=xml',
     defaultCategory: 'Web',
   },
   {
     name: 'chrisheilmann',
-    target: 'http://feeds.feedburner.com/chrisheilmann',
+    target: 'https://feeds.feedburner.com/chrisheilmann',
     defaultCategory: 'Web',
   },
   {
@@ -102,17 +102,17 @@ export const ants: Ant[] = [
   },
   {
     name: 'domenic',
-    target: 'http://domenic.me/atom.xml',
+    target: 'https://domenic.me/atom.xml',
     defaultCategory: 'Web',
   },
   {
     name: 'davidnolen',
-    target: 'http://swannodette.github.io/atom.xml',
+    target: 'https://swannodette.github.io/atom.xml',
     defaultCategory: 'Web',
   },
   {
     name: 'isquaredsoftware',
-    target: 'http://blog.isquaredsoftware.com/index.xml',
+    target: 'https://blog.isquaredsoftware.com/index.xml',
     defaultCategory: 'Web',
   },
   // {
@@ -127,17 +127,17 @@ export const ants: Ant[] = [
   },
   {
     name: 'html5rocks',
-    target: 'http://feeds.feedburner.com/html5rocks?format=xml',
+    target: 'https://feeds.feedburner.com/html5rocks?format=xml',
     defaultCategory: 'HTML5',
   },
   {
     name: 'impressivewebs',
-    target: 'http://feeds2.feedburner.com/ImpressiveWebs',
+    target: 'https://feeds2.feedburner.com/ImpressiveWebs',
     defaultCategory: 'Web',
   },
   {
     name: 'itebooks',
-    target: 'http://feeds.feedburner.com/IT-eBooks',
+    target: 'https://feeds.feedburner.com/IT-eBooks',
     defaultCategory: 'Books',
   },
 
@@ -153,7 +153,7 @@ export const ants: Ant[] = [
   },
   {
     name: 'hacksmozilla',
-    target: 'http://hacks.mozilla.org/feed/',
+    target: 'https://hacks.mozilla.org/feed/',
     defaultCategory: 'Web',
   },
   {
@@ -163,14 +163,14 @@ export const ants: Ant[] = [
   },
   {
     name: 'npmawesome',
-    target: 'http://feeds.feedburner.com/npmawesome',
+    target: 'https://feeds.feedburner.com/npmawesome',
     defaultCategory: 'npm',
   },
-  // {
-  //   name: 'sitepoint',
-  //   target: 'http://www.sitepoint.com/feed/',
-  //   defaultCategory: 'Web',
-  // },
+  {
+    name: 'sitepoint',
+    target: 'https://www.sitepoint.com/sitepoint.rss',
+    defaultCategory: 'Web',
+  },
   // {
   //   name: 'freetechbooks',
   //   target: 'http://www.freetechbooks.com/rss',
@@ -186,14 +186,14 @@ export const ants: Ant[] = [
     target: 'http://unscriptable.com/feed/',
     defaultCategory: 'JavaScript',
   },
-  // {
-  //   name: 'w3',
-  //   target: 'http://www.w3.org/blog/news/feed',
-  //   defaultCategory: 'Web',
-  // },
+  {
+    name: 'w3',
+    target: 'https://www.w3.org/news/feed/',
+    defaultCategory: 'Web',
+  },
   {
     name: 'webapplog',
-    target: 'http://webapplog.com/feed/',
+    target: 'https://webapplog.com/feed/',
     defaultCategory: 'Web',
   },
   // {
@@ -203,7 +203,7 @@ export const ants: Ant[] = [
   // },
   {
     name: 'whencaniuse',
-    target: 'http://feeds.feedburner.com/WhenCanIUse',
+    target: 'https://feeds.feedburner.com/WhenCanIUse',
     defaultCategory: 'News',
   },
   // {
@@ -223,7 +223,7 @@ export const ants: Ant[] = [
   },
   {
     name: 'javascriptplayground',
-    target: 'http://feeds.feedburner.com/TheJavascriptPlayground',
+    target: 'https://feeds.feedburner.com/TheJavascriptPlayground',
     defaultCategory: 'Javascript',
   },
   {
@@ -254,7 +254,7 @@ export const ants: Ant[] = [
   },
   {
     name: 'rhyous',
-    target: 'http://www.rhyous.com/feed/',
+    target: 'https://www.rhyous.com/feed/',
     defaultCategory: 'C#',
   },
   // { name: 'scotch', target: 'https://scotch.io/feed', defaultCategory: 'Web Dev' },
@@ -290,7 +290,7 @@ export const ants: Ant[] = [
   // { name: 'abandoned', target: 'http://pepelsbey.net/feed/', defaultCategory: 'Web' },
   {
     name: 'smashingmagazine',
-    target: 'http://rss1.smashingmagazine.com/feed/',
+    target: 'https://rss1.smashingmagazine.com/feed/',
     defaultCategory: 'Web',
   },
   // { name: 'dead', target: 'http://www.templateworld.com/free_templates.html', defaultCategory: 'Web' },
