@@ -21,8 +21,7 @@ export async function harvestResource({
         }
         stream = got.stream(url, {
             headers: {
-                'User-Agent':
-                    'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/101.0.4951.67 Safari/537.36',
+                'User-Agent': 'webhive/1.0 (+https://github.com/unlight/webhive)',
             },
             https: { rejectUnauthorized: false },
         });
